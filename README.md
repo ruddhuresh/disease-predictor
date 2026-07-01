@@ -1,6 +1,6 @@
 # disease-predictor
 basic Heart Disease Prediction System using ML | Logistic Regression, Random Forest &amp; SVM | Python, Scikit-learn, Pandas | 85%+ Accuracy
-# ❤️ Heart Disease Prediction System
+# Heart Disease Prediction System
 
 A Machine Learning project to predict the likelihood of heart disease
 using patient health data.
